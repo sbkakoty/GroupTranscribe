@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="MainScreenWithConvCell" customModule="ttgrouptranscribe" customModuleProvider="target"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="conversationCell" id="gTV-IL-0wX" customClass="MainScreenWithConvCell" customModule="ttgrouptranscribe" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="130" height="130"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="130" height="130"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Xw5-rb-oVo">
+                        <rect key="frame" x="10" y="10" width="110" height="110"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="Xw5-rb-oVo" firstAttribute="centerX" secondItem="gTV-IL-0wX" secondAttribute="centerX" id="NeQ-Sr-kqh"/>
+                <constraint firstItem="Xw5-rb-oVo" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="10" id="Qev-gk-Gf7"/>
+                <constraint firstItem="Xw5-rb-oVo" firstAttribute="centerY" secondItem="gTV-IL-0wX" secondAttribute="centerY" id="Smh-mQ-1SF"/>
+                <constraint firstItem="Xw5-rb-oVo" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="10" id="Vyz-ql-NTt"/>
+            </constraints>
+            <size key="customSize" width="145" height="139"/>
+            <connections>
+                <outlet property="cellView" destination="Xw5-rb-oVo" id="6UM-bU-9K7"/>
+            </connections>
+            <point key="canvasLocation" x="206.52173913043481" y="107.47767857142857"/>
+        </collectionViewCell>
+    </objects>
+</document>

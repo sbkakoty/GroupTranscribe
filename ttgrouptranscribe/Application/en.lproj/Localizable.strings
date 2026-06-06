@@ -1,0 +1,64 @@
+/* 
+  Localizable.strings
+  ttgrouptranscribe
+
+  Created by Sonjoy Borkakoty on 29/11/22.
+  
+*/
+
+/* Signup VC*/
+"navBarTitleSignupVC" = "";
+"cardViewSignupVCTitle" = "Welcome";
+"cardViewSignupVCCaption" = "First, choose user name and your language. This data can be changed later in the settings.";
+"UserNameLabel" = "User name";
+"UserNamePlaceHolder" = "Display name for other participants";
+"LanguageLabel" = "Language";
+"LanguagePlaceHolder" = "What language do you speak?";
+"buttonDoneLabel" = "Done";
+
+/* Settings VC*/
+"buttonUpdateLabel" = "Update";
+"buttonEditLabel" = "Edit";
+"countryPickerCloseLabel" = "Close";
+"countryPickerTitleLabel" = "Language";
+"countryPickerSearchPlaceholder" = "Search Language";
+
+/* Main VC*/
+"buttonJoin" = "Join";
+"buttonStart" = "Start";
+"headerLabel" = "Live transcription and translation for your conversation!";
+"subHeaderLabel" = "Select Start on the home screen
+to host a conversation, or join an ongoing conversation with a 5-letter conversation code.";
+
+/* Nearby Search VC*/
+"nearbySearchTitle" = "Nearby Session";
+"nearbySearchSubTitle" = "Searching for Nearby Session...";
+
+/* Join Conversation VC */
+"titleLabel" = "Join to Conversation";
+"subTitleLabel" = "Enter 5-letter converence code to join an ongoing conversation.";
+"joinWithQRCodeLabel" = "Or join with QR-code";
+"invalidConversationCode" = "This room does not exist! Try again.";
+
+/* Nearby Search VC*/
+"nearbySearchTitle" = "Nearby Session";
+"nearbySearchSubTitle" = "Searching for Nearby Session...";
+
+/* Scan QRCode VC*/
+"scanQRCodeTitle" = "Invite";
+"scanQRCodeSubTitle" = "Scan or enter conversation code in Group Transcribe app";
+"alertScanningTitle" = "Scanning not supported";
+"alertScanningMessage" = "Your device does not support scanning a code from an item. Please use a device with a camera.";
+
+/* Enter conversation VC*/
+"alertTitleSessionTimeout" = "Session Timeout";
+"alertMessageSessionTimeout" = "Your session has been timeout due to the inactivity!";
+"alertButtonOK" = "OK";
+"alertTitleSendMessage" = "Send Message";
+"alertMessageSendMessage" = "Message can't be send! Please try again.";
+
+/* View Participants VC*/
+"participantsLabel" = "Participants";
+
+/* Invite VC*/
+"alertCopyCodeMessage" = "Invite code copied successfully!";

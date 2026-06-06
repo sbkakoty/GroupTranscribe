@@ -1,0 +1,247 @@
+[
+    {
+      "languageName": "English (US)",
+      "languageCode": "en",
+      "isoCode": "US"
+    },
+  {
+    "languageName": "Arabic",
+    "languageCode": "ar",
+    "isoCode": "SA"
+  },
+  {
+    "languageName": "Armenian",
+    "languageCode": "hy",
+    "isoCode": "AM"
+  },
+  {
+    "languageName": "Belarusian",
+    "languageCode": "be-BY",
+    "isoCode": "BY"
+  },
+  {
+    "languageName": "Bulgarian",
+    "languageCode": "bg-BG",
+    "isoCode": "BG"
+  },
+  {
+    "languageName": "Catalan",
+    "languageCode": "ca",
+    "isoCode": "ES"
+  },
+  {
+    "languageName": "Chinese (Hong Kong)",
+    "languageCode": "zh-HK",
+    "isoCode": "HK"
+  },
+  {
+    "languageName": "Chinese (Simplified)",
+    "languageCode": "zh-Hans",
+    "isoCode": "CN"
+  },
+  {
+    "languageName": "Chinese (Traditional)",
+    "languageCode": "zh-Hant",
+    "isoCode": "CN"
+  },
+  {
+    "languageName": "Croatian",
+    "languageCode": "hr",
+    "isoCode": "HR"
+  },
+  {
+    "languageName": "Czech",
+    "languageCode": "cs",
+    "isoCode": "CZ"
+  },
+  {
+    "languageName": "Danish",
+    "languageCode": "da",
+    "isoCode": "DK"
+  },
+  {
+    "languageName": "Dutch",
+    "languageCode": "nl",
+    "isoCode": "NL"
+  },
+  {
+    "languageName": "English (UK)",
+    "languageCode": "en-GB",
+    "isoCode": "GB"
+  },
+  {
+    "languageName": "English (AU)",
+    "languageCode": "en-AU",
+    "isoCode": "AU"
+  },
+  {
+    "languageName": "Estonian (Estonia)",
+    "languageCode": "et-EE",
+    "isoCode": "EE"
+  },
+  {
+    "languageName": "Finnish",
+    "languageCode": "fi",
+    "isoCode": "FI"
+  },
+  {
+    "languageName": "French",
+    "languageCode": "fr",
+    "isoCode": "FR"
+  },
+  {
+    "languageName": "French (Canada)",
+    "languageCode": "fr-CA",
+    "isoCode": "CA"
+  },
+  {
+    "languageName": "German",
+    "languageCode": "de",
+    "isoCode": "DE"
+  },
+  {
+    "languageName": "Greek",
+    "languageCode": "el",
+    "isoCode": "GR"
+  },
+  {
+    "languageName": "Hebrew",
+    "languageCode": "he",
+    "isoCode": "IL"
+  },
+  {
+    "languageName": "Hindi",
+    "languageCode": "hi",
+    "isoCode": "IN"
+  },
+  {
+    "languageName": "Hungarian",
+    "languageCode": "hu",
+    "isoCode": "HU"
+  },
+  {
+    "languageName": "Indonesian",
+    "languageCode": "id",
+    "isoCode": "ID"
+  },
+  {
+    "languageName": "Irish (Ireland)",
+    "languageCode": "ga-IE",
+    "isoCode": "IE"
+  },
+  {
+    "languageName": "Italian",
+    "languageCode": "it",
+    "isoCode": "IT"
+  },
+  {
+    "languageName": "Japanese",
+    "languageCode": "ja",
+    "isoCode": "JP"
+  },
+  {
+    "languageName": "Kazakh (Kazakhstan)",
+    "languageCode": "kk-KZ",
+    "isoCode": "KZ"
+  },
+  {
+    "languageName": "Korean",
+    "languageCode": "ko",
+    "isoCode": "KR"
+  },
+  {
+    "languageName": "Latvian (Latvia)",
+    "languageCode": "lv-LV",
+    "isoCode": "LV"
+  },
+  {
+    "languageName": "Lithuanian (Lithuania)",
+    "languageCode": "lt-LT",
+    "isoCode": "LT"
+  },
+  {
+    "languageName": "Luxembourgish",
+    "languageCode": "lb",
+    "isoCode": "LU"
+  },
+  {
+    "languageName": "Luxembourgish (Luxembourg)",
+    "languageCode": "lb-LU",
+    "isoCode": "LU"
+  },
+  {
+    "languageName": "Malay",
+    "languageCode": "ms",
+    "isoCode": "MY"
+  },
+  {
+    "languageName": "Norwegian",
+    "languageCode": "nb",
+    "isoCode": "NO"
+  },
+  {
+    "languageName": "Polish",
+    "languageCode": "pl",
+    "isoCode": "PL"
+  },
+  {
+    "languageName": "Portuguese (Brazil)",
+    "languageCode": "pt-BR",
+    "isoCode": "BR"
+  },
+  {
+    "languageName": "Portuguese (Portugal)",
+    "languageCode": "pt-PT",
+    "isoCode": "PT"
+  },
+  {
+    "languageName": "Romanian",
+    "languageCode": "ro",
+    "isoCode": "RO"
+  },
+  {
+    "languageName": "Russian",
+    "languageCode": "ru",
+    "isoCode": "RU"
+  },
+  {
+    "languageName": "Slovak",
+    "languageCode": "sk",
+    "isoCode": "SK"
+  },
+  {
+    "languageName": "Spanish",
+    "languageCode": "es",
+    "isoCode": "ES"
+  },
+  {
+    "languageName": "Spanish (Latin America)",
+    "languageCode": "es-419",
+    "isoCode": "AR"
+  },
+  {
+    "languageName": "Swedish",
+    "languageCode": "sv",
+    "isoCode": "SE"
+  },
+  {
+    "languageName": "Thai",
+    "languageCode": "th",
+    "isoCode": "TH"
+  },
+  {
+    "languageName": "Turkish",
+    "languageCode": "tr",
+    "isoCode": "TR"
+  },
+  {
+    "languageName": "Ukrainian",
+    "languageCode": "uk",
+    "isoCode": "UA"
+  },
+  {
+    "languageName": "Vietnamese",
+    "languageCode": "vi",
+    "isoCode": "VN"
+  }
+]

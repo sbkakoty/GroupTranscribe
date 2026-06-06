@@ -1,0 +1,1048 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 53;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		162A45F2294F49FA004CCC67 /* UserAvatarColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 162A45F1294F49FA004CCC67 /* UserAvatarColor.swift */; };
+		1638B046297A6A2F00250E08 /* UIViewController+Extn.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1638B045297A6A2E00250E08 /* UIViewController+Extn.swift */; };
+		1657CADB29430BCC00A75B06 /* ParticipantsCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1657CAD929430BCC00A75B06 /* ParticipantsCell.swift */; };
+		1657CADC29430BCC00A75B06 /* ParticipantsCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 1657CADA29430BCC00A75B06 /* ParticipantsCell.xib */; };
+		1657CADE29430BFD00A75B06 /* GTViewParticipantsVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1657CADD29430BFD00A75B06 /* GTViewParticipantsVC.swift */; };
+		165D15F1293C986B00D1DDD4 /* MasterViewMainScreenWithConv.xib in Resources */ = {isa = PBXBuildFile; fileRef = 165D15F0293C986B00D1DDD4 /* MasterViewMainScreenWithConv.xib */; };
+		165D15F7293C9CA200D1DDD4 /* MainScreenWithConvCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 165D15F5293C9CA200D1DDD4 /* MainScreenWithConvCell.swift */; };
+		165D15F8293C9CA200D1DDD4 /* MainScreenWithConvCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 165D15F6293C9CA200D1DDD4 /* MainScreenWithConvCell.xib */; };
+		165D15FA293C9EF700D1DDD4 /* GTMainScreenWithConvVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 165D15F9293C9EF700D1DDD4 /* GTMainScreenWithConvVC.swift */; };
+		165D15FD293CEA4E00D1DDD4 /* CustomUICollectionViewFlowLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 165D15FC293CEA4E00D1DDD4 /* CustomUICollectionViewFlowLayout.swift */; };
+		166A8E462939D13E00ABB8A9 /* NearbyDeviceGT.swift in Sources */ = {isa = PBXBuildFile; fileRef = 166A8E452939D13E00ABB8A9 /* NearbyDeviceGT.swift */; };
+		166A8E492939D30000ABB8A9 /* GTConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 166A8E482939D30000ABB8A9 /* GTConstants.swift */; };
+		166A8E4B2939D3BA00ABB8A9 /* GTUserData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 166A8E4A2939D3BA00ABB8A9 /* GTUserData.swift */; };
+		166A8E4D2939DF0B00ABB8A9 /* GTNearbySearchVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 166A8E4C2939DF0B00ABB8A9 /* GTNearbySearchVC.swift */; };
+		166A8E4F2939F79200ABB8A9 /* SpinnerViewGT.swift in Sources */ = {isa = PBXBuildFile; fileRef = 166A8E4E2939F79200ABB8A9 /* SpinnerViewGT.swift */; };
+		166A8E58293A1DF700ABB8A9 /* NearbySessionCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 166A8E56293A1DF700ABB8A9 /* NearbySessionCell.swift */; };
+		166A8E59293A1DF700ABB8A9 /* NearbySessionCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 166A8E57293A1DF700ABB8A9 /* NearbySessionCell.xib */; };
+		166D71CE2935C23200732026 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 166D71CD2935C23200732026 /* AppDelegate.swift */; };
+		166D71D02935C23200732026 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 166D71CF2935C23200732026 /* SceneDelegate.swift */; };
+		166D71D72935C23200732026 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 166D71D62935C23200732026 /* Assets.xcassets */; };
+		166D71E42935C59200732026 /* UIColor+Extn.swift in Sources */ = {isa = PBXBuildFile; fileRef = 166D71E32935C59200732026 /* UIColor+Extn.swift */; };
+		166D71E62935C87800732026 /* CustomLaunchScreenGT.xib in Resources */ = {isa = PBXBuildFile; fileRef = 166D71E52935C87800732026 /* CustomLaunchScreenGT.xib */; };
+		166D71E82935C8A700732026 /* LaunchScreenGT.swift in Sources */ = {isa = PBXBuildFile; fileRef = 166D71E72935C8A700732026 /* LaunchScreenGT.swift */; };
+		166D71EB2935C9CD00732026 /* GTRegisterVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 166D71EA2935C9CD00732026 /* GTRegisterVC.swift */; };
+		166D71EE2935D1E700732026 /* MasterViewSignupGT.xib in Resources */ = {isa = PBXBuildFile; fileRef = 166D71ED2935D1E700732026 /* MasterViewSignupGT.xib */; };
+		166D71F12935D2ED00732026 /* HelperGT.swift in Sources */ = {isa = PBXBuildFile; fileRef = 166D71F02935D2ED00732026 /* HelperGT.swift */; };
+		166D71F42935F83D00732026 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 166D71F62935F83D00732026 /* Localizable.strings */; };
+		1685B75A293863000049D561 /* GTSettingsScreenVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1685B759293863000049D561 /* GTSettingsScreenVC.swift */; };
+		1685B75D293864AE0049D561 /* MasterViewSettingsGT.xib in Resources */ = {isa = PBXBuildFile; fileRef = 1685B75C293864AE0049D561 /* MasterViewSettingsGT.xib */; };
+		16AA02F42946F218008359AE /* ResignedUser+DTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16AA02F32946F218008359AE /* ResignedUser+DTO.swift */; };
+		16B5381C29939612002D8D16 /* TranslatedText+DTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16B5381A29939612002D8D16 /* TranslatedText+DTO.swift */; };
+		16B5381D29939612002D8D16 /* SpeechToText+DTP.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16B5381B29939612002D8D16 /* SpeechToText+DTP.swift */; };
+		16BA7CE9294048ED00A8C115 /* MasterViewJoinWithQRCode.xib in Resources */ = {isa = PBXBuildFile; fileRef = 16BA7CE8294048ED00A8C115 /* MasterViewJoinWithQRCode.xib */; };
+		16BA7CEB2940492D00A8C115 /* GTJoinConversationWithQRCodeVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16BA7CEA2940492D00A8C115 /* GTJoinConversationWithQRCodeVC.swift */; };
+		16BA7CF129406DFE00A8C115 /* MasterViewStartConv.xib in Resources */ = {isa = PBXBuildFile; fileRef = 16BA7CF029406DFE00A8C115 /* MasterViewStartConv.xib */; };
+		16BA7CF329406E2E00A8C115 /* GTStartConvVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16BA7CF229406E2E00A8C115 /* GTStartConvVC.swift */; };
+		16BA7CF529408CE400A8C115 /* GTInviteVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16BA7CF429408CE400A8C115 /* GTInviteVC.swift */; };
+		16BC594529756FCE002D00BB /* GTChatMessageCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16BC594329756FCE002D00BB /* GTChatMessageCell.swift */; };
+		16BC594629756FCE002D00BB /* GTChatMessageCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 16BC594429756FCE002D00BB /* GTChatMessageCell.xib */; };
+		16BC59492975702F002D00BB /* LayoutChatMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16BC59482975702F002D00BB /* LayoutChatMessage.swift */; };
+		16BE2016293B59AF00CC3AB4 /* AuthenticationGT.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16BE2015293B59AF00CC3AB4 /* AuthenticationGT.swift */; };
+		16BE2018293B649200CC3AB4 /* ConversationViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16BE2017293B649200CC3AB4 /* ConversationViewModel.swift */; };
+		16BE201A293B64DA00CC3AB4 /* Conversation+DTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16BE2019293B64DA00CC3AB4 /* Conversation+DTO.swift */; };
+		16BE2026293BA8E700CC3AB4 /* CircleGT.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16BE2025293BA8E700CC3AB4 /* CircleGT.swift */; };
+		16C2EFA6293F1EB900C18546 /* GTJoinConversationWithCodeVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16C2EFA5293F1EB900C18546 /* GTJoinConversationWithCodeVC.swift */; };
+		16C740FD296ECD180061B812 /* OTPTextFieldGT.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16C740FC296ECD180061B812 /* OTPTextFieldGT.swift */; };
+		16C740FF296ECD370061B812 /* OTPStackViewGT.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16C740FE296ECD370061B812 /* OTPStackViewGT.swift */; };
+		16CE95212937142300131027 /* countries.json in Resources */ = {isa = PBXBuildFile; fileRef = 16CE95202937142300131027 /* countries.json */; };
+		16CE9526293714A700131027 /* Country.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16CE9525293714A700131027 /* Country.swift */; };
+		16CE9528293714F400131027 /* CountryManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16CE9527293714F400131027 /* CountryManager.swift */; };
+		16CE952A2937151600131027 /* CountryPickerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16CE95292937151600131027 /* CountryPickerViewController.swift */; };
+		16CE952C2937152100131027 /* CountryPickerCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16CE952B2937152100131027 /* CountryPickerCell.swift */; };
+		16CE952E2937156200131027 /* ColorCompatibility.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16CE952D2937156200131027 /* ColorCompatibility.swift */; };
+		16CE95302937156900131027 /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16CE952F2937156900131027 /* Config.swift */; };
+		16CE953229371E0000131027 /* String+Extn.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16CE953129371E0000131027 /* String+Extn.swift */; };
+		16CE953529371E0B00131027 /* UIStackView+Extn.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16CE953329371E0B00131027 /* UIStackView+Extn.swift */; };
+		16CE953629371E0B00131027 /* UIView+Extn.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16CE953429371E0B00131027 /* UIView+Extn.swift */; };
+		16CE95382937536600131027 /* LocalizeUtilsGT.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16CE95372937536600131027 /* LocalizeUtilsGT.swift */; };
+		16CE954729375E7F00131027 /* UIFont+Extn.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16CE954629375E7F00131027 /* UIFont+Extn.swift */; };
+		16CE954E2937803800131027 /* MasterViewMainGT.xib in Resources */ = {isa = PBXBuildFile; fileRef = 16CE954D2937803800131027 /* MasterViewMainGT.xib */; };
+		16CE95502937805200131027 /* GTMainScreenVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16CE954F2937805200131027 /* GTMainScreenVC.swift */; };
+		16D25C2E296FED2600B9351E /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 16D25C2D296FED2600B9351E /* GoogleService-Info.plist */; };
+		16D77C7A293DD55200EE2B20 /* ConversactionUser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16D77C79293DD55200EE2B20 /* ConversactionUser.swift */; };
+		16DB5E2729483CBB00CC9908 /* NewlyJoinedUser+DTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16DB5E2629483CBB00CC9908 /* NewlyJoinedUser+DTO.swift */; };
+		16E547442941B2C9005162BA /* MasterViewEnterConvRoom.xib in Resources */ = {isa = PBXBuildFile; fileRef = 16E547432941B2C9005162BA /* MasterViewEnterConvRoom.xib */; };
+		16E547462941B305005162BA /* GTEnterConvRoomVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16E547452941B305005162BA /* GTEnterConvRoomVC.swift */; };
+		16E5474C2941F995005162BA /* ConversationChatViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16E5474B2941F995005162BA /* ConversationChatViewModel.swift */; };
+		16E5474F2941FE60005162BA /* ChatUser+DTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16E5474E2941FE60005162BA /* ChatUser+DTO.swift */; };
+		16E5475129420040005162BA /* ChatMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16E5475029420040005162BA /* ChatMessage.swift */; };
+		5C3C9FD5859B27E4619FC063 /* Pods_ttgrouptranscribe.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D720A7BFD3B2E2529C04086C /* Pods_ttgrouptranscribe.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		162A45F1294F49FA004CCC67 /* UserAvatarColor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserAvatarColor.swift; sourceTree = "<group>"; };
+		163495AF29507F2400E5F8BF /* ttgrouptranscribe-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "ttgrouptranscribe-Bridging-Header.h"; sourceTree = "<group>"; };
+		1638B045297A6A2E00250E08 /* UIViewController+Extn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIViewController+Extn.swift"; sourceTree = "<group>"; };
+		1657CAD929430BCC00A75B06 /* ParticipantsCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParticipantsCell.swift; sourceTree = "<group>"; };
+		1657CADA29430BCC00A75B06 /* ParticipantsCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = ParticipantsCell.xib; sourceTree = "<group>"; };
+		1657CADD29430BFD00A75B06 /* GTViewParticipantsVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GTViewParticipantsVC.swift; sourceTree = "<group>"; };
+		165D15F0293C986B00D1DDD4 /* MasterViewMainScreenWithConv.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MasterViewMainScreenWithConv.xib; sourceTree = "<group>"; };
+		165D15F5293C9CA200D1DDD4 /* MainScreenWithConvCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainScreenWithConvCell.swift; sourceTree = "<group>"; };
+		165D15F6293C9CA200D1DDD4 /* MainScreenWithConvCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MainScreenWithConvCell.xib; sourceTree = "<group>"; };
+		165D15F9293C9EF700D1DDD4 /* GTMainScreenWithConvVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GTMainScreenWithConvVC.swift; sourceTree = "<group>"; };
+		165D15FC293CEA4E00D1DDD4 /* CustomUICollectionViewFlowLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomUICollectionViewFlowLayout.swift; sourceTree = "<group>"; };
+		166A8E452939D13E00ABB8A9 /* NearbyDeviceGT.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NearbyDeviceGT.swift; sourceTree = "<group>"; };
+		166A8E482939D30000ABB8A9 /* GTConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GTConstants.swift; sourceTree = "<group>"; };
+		166A8E4A2939D3BA00ABB8A9 /* GTUserData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GTUserData.swift; sourceTree = "<group>"; };
+		166A8E4C2939DF0B00ABB8A9 /* GTNearbySearchVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GTNearbySearchVC.swift; sourceTree = "<group>"; };
+		166A8E4E2939F79200ABB8A9 /* SpinnerViewGT.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpinnerViewGT.swift; sourceTree = "<group>"; };
+		166A8E56293A1DF700ABB8A9 /* NearbySessionCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NearbySessionCell.swift; sourceTree = "<group>"; };
+		166A8E57293A1DF700ABB8A9 /* NearbySessionCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = NearbySessionCell.xib; sourceTree = "<group>"; };
+		166D71CA2935C23200732026 /* ttgrouptranscribe.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ttgrouptranscribe.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		166D71CD2935C23200732026 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		166D71CF2935C23200732026 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		166D71D62935C23200732026 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		166D71DB2935C23200732026 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		166D71E32935C59200732026 /* UIColor+Extn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIColor+Extn.swift"; sourceTree = "<group>"; };
+		166D71E52935C87800732026 /* CustomLaunchScreenGT.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = CustomLaunchScreenGT.xib; sourceTree = "<group>"; };
+		166D71E72935C8A700732026 /* LaunchScreenGT.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchScreenGT.swift; sourceTree = "<group>"; };
+		166D71EA2935C9CD00732026 /* GTRegisterVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GTRegisterVC.swift; sourceTree = "<group>"; };
+		166D71ED2935D1E700732026 /* MasterViewSignupGT.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MasterViewSignupGT.xib; sourceTree = "<group>"; };
+		166D71F02935D2ED00732026 /* HelperGT.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelperGT.swift; sourceTree = "<group>"; };
+		166D71F52935F83D00732026 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		1685B759293863000049D561 /* GTSettingsScreenVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GTSettingsScreenVC.swift; sourceTree = "<group>"; };
+		1685B75C293864AE0049D561 /* MasterViewSettingsGT.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MasterViewSettingsGT.xib; sourceTree = "<group>"; };
+		16AA02F32946F218008359AE /* ResignedUser+DTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ResignedUser+DTO.swift"; sourceTree = "<group>"; };
+		16B5381A29939612002D8D16 /* TranslatedText+DTO.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "TranslatedText+DTO.swift"; sourceTree = "<group>"; };
+		16B5381B29939612002D8D16 /* SpeechToText+DTP.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "SpeechToText+DTP.swift"; sourceTree = "<group>"; };
+		16BA7CE8294048ED00A8C115 /* MasterViewJoinWithQRCode.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MasterViewJoinWithQRCode.xib; sourceTree = "<group>"; };
+		16BA7CEA2940492D00A8C115 /* GTJoinConversationWithQRCodeVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GTJoinConversationWithQRCodeVC.swift; sourceTree = "<group>"; };
+		16BA7CF029406DFE00A8C115 /* MasterViewStartConv.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MasterViewStartConv.xib; sourceTree = "<group>"; };
+		16BA7CF229406E2E00A8C115 /* GTStartConvVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GTStartConvVC.swift; sourceTree = "<group>"; };
+		16BA7CF429408CE400A8C115 /* GTInviteVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GTInviteVC.swift; sourceTree = "<group>"; };
+		16BC594329756FCE002D00BB /* GTChatMessageCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GTChatMessageCell.swift; sourceTree = "<group>"; };
+		16BC594429756FCE002D00BB /* GTChatMessageCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = GTChatMessageCell.xib; sourceTree = "<group>"; };
+		16BC59482975702F002D00BB /* LayoutChatMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayoutChatMessage.swift; sourceTree = "<group>"; };
+		16BE2015293B59AF00CC3AB4 /* AuthenticationGT.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticationGT.swift; sourceTree = "<group>"; };
+		16BE2017293B649200CC3AB4 /* ConversationViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationViewModel.swift; sourceTree = "<group>"; };
+		16BE2019293B64DA00CC3AB4 /* Conversation+DTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Conversation+DTO.swift"; sourceTree = "<group>"; };
+		16BE2025293BA8E700CC3AB4 /* CircleGT.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleGT.swift; sourceTree = "<group>"; };
+		16C2EFA5293F1EB900C18546 /* GTJoinConversationWithCodeVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GTJoinConversationWithCodeVC.swift; sourceTree = "<group>"; };
+		16C740FC296ECD180061B812 /* OTPTextFieldGT.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OTPTextFieldGT.swift; sourceTree = "<group>"; };
+		16C740FE296ECD370061B812 /* OTPStackViewGT.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OTPStackViewGT.swift; sourceTree = "<group>"; };
+		16CE95202937142300131027 /* countries.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = countries.json; sourceTree = "<group>"; };
+		16CE9525293714A700131027 /* Country.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Country.swift; sourceTree = "<group>"; };
+		16CE9527293714F400131027 /* CountryManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CountryManager.swift; sourceTree = "<group>"; };
+		16CE95292937151600131027 /* CountryPickerViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CountryPickerViewController.swift; sourceTree = "<group>"; };
+		16CE952B2937152100131027 /* CountryPickerCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CountryPickerCell.swift; sourceTree = "<group>"; };
+		16CE952D2937156200131027 /* ColorCompatibility.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ColorCompatibility.swift; sourceTree = "<group>"; };
+		16CE952F2937156900131027 /* Config.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
+		16CE953129371E0000131027 /* String+Extn.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "String+Extn.swift"; sourceTree = "<group>"; };
+		16CE953329371E0B00131027 /* UIStackView+Extn.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "UIStackView+Extn.swift"; sourceTree = "<group>"; };
+		16CE953429371E0B00131027 /* UIView+Extn.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "UIView+Extn.swift"; sourceTree = "<group>"; };
+		16CE95372937536600131027 /* LocalizeUtilsGT.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalizeUtilsGT.swift; sourceTree = "<group>"; };
+		16CE954629375E7F00131027 /* UIFont+Extn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIFont+Extn.swift"; sourceTree = "<group>"; };
+		16CE954D2937803800131027 /* MasterViewMainGT.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MasterViewMainGT.xib; sourceTree = "<group>"; };
+		16CE954F2937805200131027 /* GTMainScreenVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GTMainScreenVC.swift; sourceTree = "<group>"; };
+		16D25C2D296FED2600B9351E /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		16D77C79293DD55200EE2B20 /* ConversactionUser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversactionUser.swift; sourceTree = "<group>"; };
+		16DB5E2629483CBB00CC9908 /* NewlyJoinedUser+DTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NewlyJoinedUser+DTO.swift"; sourceTree = "<group>"; };
+		16E547432941B2C9005162BA /* MasterViewEnterConvRoom.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MasterViewEnterConvRoom.xib; sourceTree = "<group>"; };
+		16E547452941B305005162BA /* GTEnterConvRoomVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GTEnterConvRoomVC.swift; sourceTree = "<group>"; };
+		16E5474B2941F995005162BA /* ConversationChatViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationChatViewModel.swift; sourceTree = "<group>"; };
+		16E5474E2941FE60005162BA /* ChatUser+DTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ChatUser+DTO.swift"; sourceTree = "<group>"; };
+		16E5475029420040005162BA /* ChatMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatMessage.swift; sourceTree = "<group>"; };
+		D720A7BFD3B2E2529C04086C /* Pods_ttgrouptranscribe.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_ttgrouptranscribe.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F66E73F034ADECA127FFD13B /* Pods-ttgrouptranscribe.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ttgrouptranscribe.release.xcconfig"; path = "Target Support Files/Pods-ttgrouptranscribe/Pods-ttgrouptranscribe.release.xcconfig"; sourceTree = "<group>"; };
+		FDCD70BAA3C6AB228517E761 /* Pods-ttgrouptranscribe.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ttgrouptranscribe.debug.xcconfig"; path = "Target Support Files/Pods-ttgrouptranscribe/Pods-ttgrouptranscribe.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		166D71C72935C23200732026 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5C3C9FD5859B27E4619FC063 /* Pods_ttgrouptranscribe.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		163495AE29507EF800E5F8BF /* Header */ = {
+			isa = PBXGroup;
+			children = (
+				163495AF29507F2400E5F8BF /* ttgrouptranscribe-Bridging-Header.h */,
+			);
+			path = Header;
+			sourceTree = "<group>";
+		};
+		1657CAD629430B8100A75B06 /* ViewParticipants */ = {
+			isa = PBXGroup;
+			children = (
+				1657CAD829430BA100A75B06 /* View */,
+				1657CAD729430B9700A75B06 /* XIB */,
+			);
+			path = ViewParticipants;
+			sourceTree = "<group>";
+		};
+		1657CAD729430B9700A75B06 /* XIB */ = {
+			isa = PBXGroup;
+			children = (
+				1657CAD929430BCC00A75B06 /* ParticipantsCell.swift */,
+				1657CADA29430BCC00A75B06 /* ParticipantsCell.xib */,
+			);
+			path = XIB;
+			sourceTree = "<group>";
+		};
+		1657CAD829430BA100A75B06 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				1657CADD29430BFD00A75B06 /* GTViewParticipantsVC.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		165D15F2293C990B00D1DDD4 /* XIB */ = {
+			isa = PBXGroup;
+			children = (
+				165D15F0293C986B00D1DDD4 /* MasterViewMainScreenWithConv.xib */,
+				165D15F5293C9CA200D1DDD4 /* MainScreenWithConvCell.swift */,
+				165D15F6293C9CA200D1DDD4 /* MainScreenWithConvCell.xib */,
+			);
+			path = XIB;
+			sourceTree = "<group>";
+		};
+		165D15FB293CEA1800D1DDD4 /* Layouts */ = {
+			isa = PBXGroup;
+			children = (
+				165D15FC293CEA4E00D1DDD4 /* CustomUICollectionViewFlowLayout.swift */,
+			);
+			path = Layouts;
+			sourceTree = "<group>";
+		};
+		166A8E472939D2E200ABB8A9 /* Constants */ = {
+			isa = PBXGroup;
+			children = (
+				166A8E482939D30000ABB8A9 /* GTConstants.swift */,
+			);
+			path = Constants;
+			sourceTree = "<group>";
+		};
+		166D71C12935C23200732026 = {
+			isa = PBXGroup;
+			children = (
+				166D71CC2935C23200732026 /* ttgrouptranscribe */,
+				166D71CB2935C23200732026 /* Products */,
+				EF6C52C76634196BD3A04108 /* Pods */,
+				74658255F2CF211223703922 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		166D71CB2935C23200732026 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				166D71CA2935C23200732026 /* ttgrouptranscribe.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		166D71CC2935C23200732026 /* ttgrouptranscribe */ = {
+			isa = PBXGroup;
+			children = (
+				166D71E12935C2B700732026 /* Application */,
+				163495AE29507EF800E5F8BF /* Header */,
+				166A8E472939D2E200ABB8A9 /* Constants */,
+				166D71E92935C98100732026 /* Signup */,
+				16CE954829377F4900131027 /* MainScreen */,
+				16BE2010293B590D00CC3AB4 /* MainScreenWithConv */,
+				16BA7CEC29406D7F00A8C115 /* StartConv */,
+				16C2EFA1293EF38500C18546 /* JoinConvWithCode */,
+				16BA7CE42940487300A8C115 /* JoinConvWithQRCode */,
+				16BA7CF62940C20100A8C115 /* EnterConversationRoom */,
+				1657CAD629430B8100A75B06 /* ViewParticipants */,
+				1685B758293862BF0049D561 /* SettingsScreen */,
+				166D71EF2935D2CF00732026 /* Helper */,
+				166D71E22935C55800732026 /* Extensions */,
+				16CE951F293713B700131027 /* Resources */,
+				166D71DB2935C23200732026 /* Info.plist */,
+				16D25C2D296FED2600B9351E /* GoogleService-Info.plist */,
+			);
+			path = ttgrouptranscribe;
+			sourceTree = "<group>";
+		};
+		166D71E12935C2B700732026 /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				166D71CD2935C23200732026 /* AppDelegate.swift */,
+				166D71CF2935C23200732026 /* SceneDelegate.swift */,
+				166D71E52935C87800732026 /* CustomLaunchScreenGT.xib */,
+				166D71E72935C8A700732026 /* LaunchScreenGT.swift */,
+				166D71F62935F83D00732026 /* Localizable.strings */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		166D71E22935C55800732026 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				166D71E32935C59200732026 /* UIColor+Extn.swift */,
+				16CE953129371E0000131027 /* String+Extn.swift */,
+				16CE953329371E0B00131027 /* UIStackView+Extn.swift */,
+				16CE953429371E0B00131027 /* UIView+Extn.swift */,
+				16CE954629375E7F00131027 /* UIFont+Extn.swift */,
+				1638B045297A6A2E00250E08 /* UIViewController+Extn.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		166D71E92935C98100732026 /* Signup */ = {
+			isa = PBXGroup;
+			children = (
+				16CE95232937146A00131027 /* View */,
+				16CE95222937145E00131027 /* Model */,
+				16CE95242937147D00131027 /* ViewModel */,
+				166D71EC2935D1C600732026 /* XIB */,
+			);
+			path = Signup;
+			sourceTree = "<group>";
+		};
+		166D71EC2935D1C600732026 /* XIB */ = {
+			isa = PBXGroup;
+			children = (
+				166D71ED2935D1E700732026 /* MasterViewSignupGT.xib */,
+			);
+			path = XIB;
+			sourceTree = "<group>";
+		};
+		166D71EF2935D2CF00732026 /* Helper */ = {
+			isa = PBXGroup;
+			children = (
+				166D71F02935D2ED00732026 /* HelperGT.swift */,
+				16CE95372937536600131027 /* LocalizeUtilsGT.swift */,
+			);
+			path = Helper;
+			sourceTree = "<group>";
+		};
+		1685B758293862BF0049D561 /* SettingsScreen */ = {
+			isa = PBXGroup;
+			children = (
+				1685B759293863000049D561 /* GTSettingsScreenVC.swift */,
+				1685B75B293863040049D561 /* XIB */,
+			);
+			path = SettingsScreen;
+			sourceTree = "<group>";
+		};
+		1685B75B293863040049D561 /* XIB */ = {
+			isa = PBXGroup;
+			children = (
+				1685B75C293864AE0049D561 /* MasterViewSettingsGT.xib */,
+			);
+			path = XIB;
+			sourceTree = "<group>";
+		};
+		1686E1892950935200C6B353 /* Service */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Service;
+			sourceTree = "<group>";
+		};
+		16BA7CE42940487300A8C115 /* JoinConvWithQRCode */ = {
+			isa = PBXGroup;
+			children = (
+				16BA7CE7294048AA00A8C115 /* View */,
+				16BA7CE52940488C00A8C115 /* XIB */,
+			);
+			path = JoinConvWithQRCode;
+			sourceTree = "<group>";
+		};
+		16BA7CE52940488C00A8C115 /* XIB */ = {
+			isa = PBXGroup;
+			children = (
+				16BA7CE8294048ED00A8C115 /* MasterViewJoinWithQRCode.xib */,
+			);
+			path = XIB;
+			sourceTree = "<group>";
+		};
+		16BA7CE7294048AA00A8C115 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				16BA7CEA2940492D00A8C115 /* GTJoinConversationWithQRCodeVC.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		16BA7CEC29406D7F00A8C115 /* StartConv */ = {
+			isa = PBXGroup;
+			children = (
+				16BA7CEF29406DB100A8C115 /* View */,
+				16BA7CED29406D9F00A8C115 /* XIB */,
+			);
+			path = StartConv;
+			sourceTree = "<group>";
+		};
+		16BA7CED29406D9F00A8C115 /* XIB */ = {
+			isa = PBXGroup;
+			children = (
+				16BA7CF029406DFE00A8C115 /* MasterViewStartConv.xib */,
+			);
+			path = XIB;
+			sourceTree = "<group>";
+		};
+		16BA7CEF29406DB100A8C115 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				16BA7CF229406E2E00A8C115 /* GTStartConvVC.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		16BA7CF62940C20100A8C115 /* EnterConversationRoom */ = {
+			isa = PBXGroup;
+			children = (
+				16E547422941B296005162BA /* View */,
+				16BC594729757009002D00BB /* Layouts */,
+				16E5474D2941FE41005162BA /* Model */,
+				16E547412941B28C005162BA /* ViewModel */,
+				16E547402941B285005162BA /* XIB */,
+				1686E1892950935200C6B353 /* Service */,
+			);
+			path = EnterConversationRoom;
+			sourceTree = "<group>";
+		};
+		16BC594729757009002D00BB /* Layouts */ = {
+			isa = PBXGroup;
+			children = (
+				16BC59482975702F002D00BB /* LayoutChatMessage.swift */,
+			);
+			path = Layouts;
+			sourceTree = "<group>";
+		};
+		16BE2010293B590D00CC3AB4 /* MainScreenWithConv */ = {
+			isa = PBXGroup;
+			children = (
+				16BE2014293B599200CC3AB4 /* View */,
+				165D15FB293CEA1800D1DDD4 /* Layouts */,
+				16BE2013293B598B00CC3AB4 /* Model */,
+				16BE2011293B596E00CC3AB4 /* ViewModel */,
+				165D15F2293C990B00D1DDD4 /* XIB */,
+			);
+			path = MainScreenWithConv;
+			sourceTree = "<group>";
+		};
+		16BE2011293B596E00CC3AB4 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				16BE2017293B649200CC3AB4 /* ConversationViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		16BE2013293B598B00CC3AB4 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				16BE2015293B59AF00CC3AB4 /* AuthenticationGT.swift */,
+				16BE2019293B64DA00CC3AB4 /* Conversation+DTO.swift */,
+				16D77C79293DD55200EE2B20 /* ConversactionUser.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		16BE2014293B599200CC3AB4 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				165D15F9293C9EF700D1DDD4 /* GTMainScreenWithConvVC.swift */,
+				16BE2025293BA8E700CC3AB4 /* CircleGT.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		16C2EFA1293EF38500C18546 /* JoinConvWithCode */ = {
+			isa = PBXGroup;
+			children = (
+				16C2EFA4293EF45000C18546 /* View */,
+			);
+			path = JoinConvWithCode;
+			sourceTree = "<group>";
+		};
+		16C2EFA4293EF45000C18546 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				16C2EFA5293F1EB900C18546 /* GTJoinConversationWithCodeVC.swift */,
+				16C740FC296ECD180061B812 /* OTPTextFieldGT.swift */,
+				16C740FE296ECD370061B812 /* OTPStackViewGT.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		16CE951F293713B700131027 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				16CE95202937142300131027 /* countries.json */,
+				166D71D62935C23200732026 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		16CE95222937145E00131027 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				16CE9525293714A700131027 /* Country.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		16CE95232937146A00131027 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				166D71EA2935C9CD00732026 /* GTRegisterVC.swift */,
+				16CE95292937151600131027 /* CountryPickerViewController.swift */,
+				16CE952B2937152100131027 /* CountryPickerCell.swift */,
+				16CE952D2937156200131027 /* ColorCompatibility.swift */,
+				16CE952F2937156900131027 /* Config.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		16CE95242937147D00131027 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				16CE9527293714F400131027 /* CountryManager.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		16CE954829377F4900131027 /* MainScreen */ = {
+			isa = PBXGroup;
+			children = (
+				16CE954929377F6000131027 /* View */,
+				16CE954B29377F7C00131027 /* Model */,
+				16CE954A29377F6A00131027 /* XIB */,
+			);
+			path = MainScreen;
+			sourceTree = "<group>";
+		};
+		16CE954929377F6000131027 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				16CE954F2937805200131027 /* GTMainScreenVC.swift */,
+				166A8E4C2939DF0B00ABB8A9 /* GTNearbySearchVC.swift */,
+				166A8E4E2939F79200ABB8A9 /* SpinnerViewGT.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		16CE954A29377F6A00131027 /* XIB */ = {
+			isa = PBXGroup;
+			children = (
+				16CE954D2937803800131027 /* MasterViewMainGT.xib */,
+				166A8E56293A1DF700ABB8A9 /* NearbySessionCell.swift */,
+				166A8E57293A1DF700ABB8A9 /* NearbySessionCell.xib */,
+			);
+			path = XIB;
+			sourceTree = "<group>";
+		};
+		16CE954B29377F7C00131027 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				166A8E452939D13E00ABB8A9 /* NearbyDeviceGT.swift */,
+				166A8E4A2939D3BA00ABB8A9 /* GTUserData.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		16E547402941B285005162BA /* XIB */ = {
+			isa = PBXGroup;
+			children = (
+				16E547432941B2C9005162BA /* MasterViewEnterConvRoom.xib */,
+				16BC594329756FCE002D00BB /* GTChatMessageCell.swift */,
+				16BC594429756FCE002D00BB /* GTChatMessageCell.xib */,
+			);
+			path = XIB;
+			sourceTree = "<group>";
+		};
+		16E547412941B28C005162BA /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				16E5474B2941F995005162BA /* ConversationChatViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		16E547422941B296005162BA /* View */ = {
+			isa = PBXGroup;
+			children = (
+				16E547452941B305005162BA /* GTEnterConvRoomVC.swift */,
+				16BA7CF429408CE400A8C115 /* GTInviteVC.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		16E5474D2941FE41005162BA /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				16E5474E2941FE60005162BA /* ChatUser+DTO.swift */,
+				16E5475029420040005162BA /* ChatMessage.swift */,
+				16AA02F32946F218008359AE /* ResignedUser+DTO.swift */,
+				16DB5E2629483CBB00CC9908 /* NewlyJoinedUser+DTO.swift */,
+				162A45F1294F49FA004CCC67 /* UserAvatarColor.swift */,
+				16B5381B29939612002D8D16 /* SpeechToText+DTP.swift */,
+				16B5381A29939612002D8D16 /* TranslatedText+DTO.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		74658255F2CF211223703922 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D720A7BFD3B2E2529C04086C /* Pods_ttgrouptranscribe.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		EF6C52C76634196BD3A04108 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				FDCD70BAA3C6AB228517E761 /* Pods-ttgrouptranscribe.debug.xcconfig */,
+				F66E73F034ADECA127FFD13B /* Pods-ttgrouptranscribe.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		166D71C92935C23200732026 /* ttgrouptranscribe */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 166D71DE2935C23200732026 /* Build configuration list for PBXNativeTarget "ttgrouptranscribe" */;
+			buildPhases = (
+				34608CB2127128C6FA9587D9 /* [CP] Check Pods Manifest.lock */,
+				166D71C62935C23200732026 /* Sources */,
+				166D71C72935C23200732026 /* Frameworks */,
+				166D71C82935C23200732026 /* Resources */,
+				16C740FB296EC2810061B812 /* ShellScript */,
+				AC0E77DCDA925EFE65854FED /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ttgrouptranscribe;
+			productName = ttgrouptranscribe;
+			productReference = 166D71CA2935C23200732026 /* ttgrouptranscribe.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		166D71C22935C23200732026 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1340;
+				LastUpgradeCheck = 1340;
+				TargetAttributes = {
+					166D71C92935C23200732026 = {
+						CreatedOnToolsVersion = 13.4.1;
+					};
+				};
+			};
+			buildConfigurationList = 166D71C52935C23200732026 /* Build configuration list for PBXProject "ttgrouptranscribe" */;
+			compatibilityVersion = "Xcode 11.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 166D71C12935C23200732026;
+			productRefGroup = 166D71CB2935C23200732026 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				166D71C92935C23200732026 /* ttgrouptranscribe */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		166D71C82935C23200732026 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				165D15F8293C9CA200D1DDD4 /* MainScreenWithConvCell.xib in Resources */,
+				166D71E62935C87800732026 /* CustomLaunchScreenGT.xib in Resources */,
+				16E547442941B2C9005162BA /* MasterViewEnterConvRoom.xib in Resources */,
+				166D71F42935F83D00732026 /* Localizable.strings in Resources */,
+				165D15F1293C986B00D1DDD4 /* MasterViewMainScreenWithConv.xib in Resources */,
+				1657CADC29430BCC00A75B06 /* ParticipantsCell.xib in Resources */,
+				166D71EE2935D1E700732026 /* MasterViewSignupGT.xib in Resources */,
+				16BA7CF129406DFE00A8C115 /* MasterViewStartConv.xib in Resources */,
+				16D25C2E296FED2600B9351E /* GoogleService-Info.plist in Resources */,
+				166A8E59293A1DF700ABB8A9 /* NearbySessionCell.xib in Resources */,
+				16BA7CE9294048ED00A8C115 /* MasterViewJoinWithQRCode.xib in Resources */,
+				16BC594629756FCE002D00BB /* GTChatMessageCell.xib in Resources */,
+				16CE95212937142300131027 /* countries.json in Resources */,
+				16CE954E2937803800131027 /* MasterViewMainGT.xib in Resources */,
+				1685B75D293864AE0049D561 /* MasterViewSettingsGT.xib in Resources */,
+				166D71D72935C23200732026 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		16C740FB296EC2810061B812 /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${TARGET_NAME}",
+				"$(SRCROOT)/$(BUILT_PRODUCTS_DIR)/$(INFOPLIST_PATH)",
+			);
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Type a script or drag a script file from your workspace to insert its path.\n\"${PODS_ROOT}/FirebaseCrashlytics/run\"\n";
+		};
+		34608CB2127128C6FA9587D9 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-ttgrouptranscribe-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		AC0E77DCDA925EFE65854FED /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ttgrouptranscribe/Pods-ttgrouptranscribe-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ttgrouptranscribe/Pods-ttgrouptranscribe-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ttgrouptranscribe/Pods-ttgrouptranscribe-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		166D71C62935C23200732026 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				16BA7CF529408CE400A8C115 /* GTInviteVC.swift in Sources */,
+				166D71F12935D2ED00732026 /* HelperGT.swift in Sources */,
+				165D15FD293CEA4E00D1DDD4 /* CustomUICollectionViewFlowLayout.swift in Sources */,
+				166A8E4F2939F79200ABB8A9 /* SpinnerViewGT.swift in Sources */,
+				165D15FA293C9EF700D1DDD4 /* GTMainScreenWithConvVC.swift in Sources */,
+				16C2EFA6293F1EB900C18546 /* GTJoinConversationWithCodeVC.swift in Sources */,
+				16BE201A293B64DA00CC3AB4 /* Conversation+DTO.swift in Sources */,
+				166D71E82935C8A700732026 /* LaunchScreenGT.swift in Sources */,
+				16CE953629371E0B00131027 /* UIView+Extn.swift in Sources */,
+				162A45F2294F49FA004CCC67 /* UserAvatarColor.swift in Sources */,
+				16DB5E2729483CBB00CC9908 /* NewlyJoinedUser+DTO.swift in Sources */,
+				16BE2026293BA8E700CC3AB4 /* CircleGT.swift in Sources */,
+				166A8E4B2939D3BA00ABB8A9 /* GTUserData.swift in Sources */,
+				166D71EB2935C9CD00732026 /* GTRegisterVC.swift in Sources */,
+				16E547462941B305005162BA /* GTEnterConvRoomVC.swift in Sources */,
+				16CE9526293714A700131027 /* Country.swift in Sources */,
+				165D15F7293C9CA200D1DDD4 /* MainScreenWithConvCell.swift in Sources */,
+				16E5475129420040005162BA /* ChatMessage.swift in Sources */,
+				1657CADB29430BCC00A75B06 /* ParticipantsCell.swift in Sources */,
+				16CE952C2937152100131027 /* CountryPickerCell.swift in Sources */,
+				16CE95302937156900131027 /* Config.swift in Sources */,
+				16AA02F42946F218008359AE /* ResignedUser+DTO.swift in Sources */,
+				16BC59492975702F002D00BB /* LayoutChatMessage.swift in Sources */,
+				16C740FF296ECD370061B812 /* OTPStackViewGT.swift in Sources */,
+				166A8E462939D13E00ABB8A9 /* NearbyDeviceGT.swift in Sources */,
+				16CE9528293714F400131027 /* CountryManager.swift in Sources */,
+				16CE953529371E0B00131027 /* UIStackView+Extn.swift in Sources */,
+				16B5381C29939612002D8D16 /* TranslatedText+DTO.swift in Sources */,
+				16BC594529756FCE002D00BB /* GTChatMessageCell.swift in Sources */,
+				16B5381D29939612002D8D16 /* SpeechToText+DTP.swift in Sources */,
+				16C740FD296ECD180061B812 /* OTPTextFieldGT.swift in Sources */,
+				166A8E4D2939DF0B00ABB8A9 /* GTNearbySearchVC.swift in Sources */,
+				16CE95502937805200131027 /* GTMainScreenVC.swift in Sources */,
+				16E5474C2941F995005162BA /* ConversationChatViewModel.swift in Sources */,
+				16D77C7A293DD55200EE2B20 /* ConversactionUser.swift in Sources */,
+				1657CADE29430BFD00A75B06 /* GTViewParticipantsVC.swift in Sources */,
+				166A8E492939D30000ABB8A9 /* GTConstants.swift in Sources */,
+				1685B75A293863000049D561 /* GTSettingsScreenVC.swift in Sources */,
+				16BA7CEB2940492D00A8C115 /* GTJoinConversationWithQRCodeVC.swift in Sources */,
+				16CE953229371E0000131027 /* String+Extn.swift in Sources */,
+				16E5474F2941FE60005162BA /* ChatUser+DTO.swift in Sources */,
+				166D71CE2935C23200732026 /* AppDelegate.swift in Sources */,
+				16CE952E2937156200131027 /* ColorCompatibility.swift in Sources */,
+				16CE952A2937151600131027 /* CountryPickerViewController.swift in Sources */,
+				16BE2018293B649200CC3AB4 /* ConversationViewModel.swift in Sources */,
+				16CE95382937536600131027 /* LocalizeUtilsGT.swift in Sources */,
+				16BA7CF329406E2E00A8C115 /* GTStartConvVC.swift in Sources */,
+				166D71D02935C23200732026 /* SceneDelegate.swift in Sources */,
+				16BE2016293B59AF00CC3AB4 /* AuthenticationGT.swift in Sources */,
+				166A8E58293A1DF700ABB8A9 /* NearbySessionCell.swift in Sources */,
+				1638B046297A6A2F00250E08 /* UIViewController+Extn.swift in Sources */,
+				16CE954729375E7F00131027 /* UIFont+Extn.swift in Sources */,
+				166D71E42935C59200732026 /* UIColor+Extn.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		166D71F62935F83D00732026 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				166D71F52935F83D00732026 /* en */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		166D71DC2935C23200732026 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		166D71DD2935C23200732026 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		166D71DF2935C23200732026 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FDCD70BAA3C6AB228517E761 /* Pods-ttgrouptranscribe.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = H4AC629C2K;
+				ENABLE_BITCODE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ttgrouptranscribe/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "ТT Group Transcribe";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "ttgrouptranscribe would like to access your Bluetooth.";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "ttgrouptranscribe would like to access your Bluetooth.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "ttgrouptranscribe would like to access Camera.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Your speech will be detected after tapping the start button.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Speak and watch your words become text or say a color to see the box change colors.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = CustomLaunchScreenGT;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.appcake.ttgrouptranscribe;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		166D71E02935C23200732026 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F66E73F034ADECA127FFD13B /* Pods-ttgrouptranscribe.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = H4AC629C2K;
+				ENABLE_BITCODE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ttgrouptranscribe/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "ТT Group Transcribe";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "ttgrouptranscribe would like to access your Bluetooth.";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "ttgrouptranscribe would like to access your Bluetooth.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "ttgrouptranscribe would like to access Camera.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Your speech will be detected after tapping the start button.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Speak and watch your words become text or say a color to see the box change colors.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = CustomLaunchScreenGT;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.appcake.ttgrouptranscribe;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		166D71C52935C23200732026 /* Build configuration list for PBXProject "ttgrouptranscribe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				166D71DC2935C23200732026 /* Debug */,
+				166D71DD2935C23200732026 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		166D71DE2935C23200732026 /* Build configuration list for PBXNativeTarget "ttgrouptranscribe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				166D71DF2935C23200732026 /* Debug */,
+				166D71E02935C23200732026 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 166D71C22935C23200732026 /* Project object */;
+}
